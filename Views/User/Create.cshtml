@@ -28,9 +28,11 @@
     </div>
 
     <div>
-        <label asp-for="Course">Course:</label>
-        <input asp-for="Course" class="form-control" />
+       <label asp-for="Course">Course:</label>
+       <input asp-for="Course" class="form-control" />
+       <span asp-validation-for="Course" class="text-danger"></span>
     </div>
+
 
     <button type="submit">Submit Form</button>
 </form>

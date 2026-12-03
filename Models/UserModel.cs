@@ -14,8 +14,8 @@ namespace MyMvcApp.Models
         [EmailAddress(ErrorMessage = "Please enter a valid email address.")]
         public string Email { get; set; } = string.Empty;
 
-        public string? Course { get; set; }
-
+         [Required(ErrorMessage = "Please enter your course.")]
+         public string Course { get; set; } = string.Empty;
     }
 }
 
